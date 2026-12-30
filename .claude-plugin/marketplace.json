@@ -1,0 +1,8 @@
+{
+  "name": "make-no-mistakes-gtm",
+  "owner": { "name": "Ryzo" },
+  "description": "Make No Mistakes GTM by Ryzo: go-to-market skills for Claude Code.",
+  "plugins": [
+    { "name": "gtm", "source": "./", "description": "Choose your industry, find the one thing holding back your growth, and get one finished fix." }
+  ]
+}
